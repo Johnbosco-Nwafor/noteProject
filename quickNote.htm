@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Notes</title>
+    <link rel="stylesheet" href="style/quickNote.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Quick Notes</h1>
+                <p>Powered By None Tech Developers</p>
+            </div>
+
+            <div class="logo-btn">
+                <button class="add-btn" onclick="openDialog()"><i class="ri-add-large-line"></i> Add</button>
+                <button class="moon-btn"><i class="ri-moon-fill"></i></button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="grid-note" id="grid-container"></main>
+
+    <dialog class="dialog">
+        <div class="dialog-container">
+            <div class="dialog-header">
+                <h1 class="header-title">Add New Title</h1>
+                <button class="close-btn" onclick="closeDialog()"><i class="ri-close-large-line"></i></button>
+            </div>
+
+            <form action="" class="form">
+                <div class="form-group">
+                    <label for="formInput" class="form-label">Title</label>
+                    <input type="text" id="formInput" class="form-input" placeholder="Enter note title....">
+                </div>
+
+                <div class="form-group">
+                    <label for="textArea" class="form-label">Content</label>
+                    <textarea id="textArea" class="textAreaInput" placeholder="Write your note here...."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="form-label">Note Colors</label>
+                    <div class="color-options">
+                        <input type="radio" name="noteColor" id="color-default" value="default" checked>
+                        <label for="color-default" class="color-option default" title="Default"></label>
+
+                        <input type="radio" name="noteColor" id="color-red" value="red">
+                        <label for="color-red" class="color-option red" title="Red"></label>
+
+                        <input type="radio" name="noteColor" id="color-blue" value="blue">
+                        <label for="color-blue" class="color-option blue" title="Blue"></label>
+
+                        <input type="radio" name="noteColor" id="color-green" value="green">
+                        <label for="color-green" class="color-option green" title="Green"></label>
+
+                        <input type="radio" name="noteColor" id="color-yellow" value="yellow">
+                        <label for="color-yellow" class="color-option yellow" title="Yellow"></label>
+
+                        <input type="radio" name="noteColor" id="color-purple" value="purple">
+                        <label for="color-purple" class="color-option purple" title="Purple"></label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="form-label" class="form-label">Images</label>
+                    <input type="file" id="note-image" accept="image/**" multiple>
+                    <label for="note-image" class="file-input-label">
+                        <i class="ri-upload-cloud-fill"></i>
+                        <span>Click to upload Images (max 5)</span>
+                    </label>
+
+                    <div class="previewImageContainer"></div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="cancel-btn" onclick="closeDialog()">Cancel</button>
+                    <button type="submit" class="save-btn">Save Notes</button>
+                </div>
+            </form>
+        </div>
+    </dialog>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/quickNote.js"></script>
+</body>
+</html>

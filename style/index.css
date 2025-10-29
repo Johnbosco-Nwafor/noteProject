@@ -1,0 +1,207 @@
+:root{
+    /*========= Colors ========*/
+    /*Color mode HSL(hue, saturation, lightness)*/
+    --white-color: hsl(0, 0%, 100%);
+    --black-color: hsl(0, 0%, 0%);
+
+    /*========== Font ======*/
+    --h1-font-size: 1.75rem;
+    --normal-font-size: 1rem;
+    --small-font-size: .813rem;
+    --accent-color: #8672FF;
+    --base-color: #fff;
+    --text-color: #2E2841;
+    --input-color: #F3F0FF;
+
+
+    /*====== Font Weight ========*/
+    --font-medium: 500;
+}
+
+/* Prevent Chrome autofill from changing background color */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    transition: background-color 5000s ease-in-out 0s; /* trick to keep background transparent */
+    -webkit-text-fill-color: var(--white-color) !important; /* keep text white */
+    caret-color: var(--white-color); /* keep cursor color white */
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.main{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.images{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.form{
+    position: relative;
+    padding: 1.5rem;
+    width: 500px;
+    border: 2px solid var(--base-color);
+    border-radius: 6px;
+    backdrop-filter: blur(15px);
+    background: rgba(0, 0, 0, .2);
+}
+
+.form h1{
+    font-size: 3rem;
+    text-transform: uppercase;
+    font-weight: 900;
+    color: var(--input-color);
+    text-align: center;
+}
+
+.form-container,
+.form-group{
+    display: grid;
+}
+
+.form-container{
+    row-gap: 1.5rem;
+    margin-top: 1.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-group{
+    grid-template-columns: max-content 1fr;
+    column-gap: .7rem;
+    align-items: center;
+}
+
+.sign-icon{
+    color: var(--input-color);
+    font-size: var(--h1-font-size);
+}
+
+.form-name{
+    width: 100%;
+    border: none;
+    outline: none;
+    position: relative;
+    z-index: 1;
+    padding-block: .8rem;
+    background: transparent;
+    color: var(--input-color);
+    font-size: var(--normal-font-size);
+}
+
+.form-input{
+    position: relative;
+    border-bottom: 2px solid var(--base-color);
+}
+
+.form-input.active{
+    border-color: #c40059;
+}
+
+.errorMessage{
+    color: #c40059;
+    text-align: center;
+}
+
+.form-label{
+    position: absolute;
+    left: 0;
+    top: 13px;
+    color: var(--input-color);
+    transition: top .3s, font-size .3s ease;
+    font-size: var(--normal-font-size);
+}
+
+.form-name:focus + .form-label{
+    top: -5px;
+    font-size: var(--small-font-size);
+}
+
+.form-name:not(:placeholder-shown).form-name:not(:focus) + .form-label{
+    top: -5px;
+    font-size: var(--small-font-size);
+}
+
+.form-check{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.check {
+    display: flex;
+    align-items: center;
+    margin-bottom: .8rem;
+}
+
+.checked{
+    height: 16px;
+    width: 16px;
+    cursor: pointer;
+    margin-right: .5rem;
+}
+
+.check a{
+    text-decoration: none;
+    color: var(--input-color);
+    transition: all .3s;
+}
+
+.check a:hover{
+    text-decoration: underline;
+}
+
+.forgot{
+    text-decoration: none;
+    color: var(--input-color);
+    transition: all .3s;
+}
+
+.forgot:hover{
+    text-decoration: underline;
+}
+
+.btn-sign{
+    width: 100%;
+    padding-block: .5rem;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+    font-size: 25px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #333;
+    margin-bottom: .5rem;
+}
+
+.account{
+    color: var(--input-color);
+}
+
+.account a{
+    text-decoration: none;
+    color: var(--input-color);
+}
+
+.account a:hover{
+    text-decoration: underline;
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style/index.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body>
+    <main class="main">
+        <img src="img/quiz-background.jpg" alt="Background Image" class="images">
+
+        <form action="" id="form" class="form">
+            <h1>Login</h1>
+            <p class="errorMessage"></p>
+
+            <div class="form-container">
+                <div class="form-group">
+                    <i class="ri-user-2-line sign-icon"></i>
+
+                    <div class="form-input">
+                        <input type="text" id="nameInput" class="form-name" placeholder="">
+                        <label for="" class="form-label">Full Name</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <i class="ri-user-2-line sign-icon"></i>
+
+                    <div class="form-input">
+                        <input type="email" id="emailInput" class="form-name" placeholder="">
+                        <label for="" class="form-label">Email</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <i class="ri-user-2-line sign-icon"></i>
+
+                    <div class="form-input">
+                        <input type="password" id="passwordInput" class="form-name" placeholder="">
+                        <label for="" class="form-label">Password</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-check">
+                <div class="check">
+                    <input type="checkbox" class="checked">
+                    <span><a href="#">Remember Me</a></span>
+                </div>
+
+                <span><a href="#" class="forgot">Forgotten Password</a></span>
+            </div>
+
+            <button class="btn-sign">LogIn</button>
+
+            <div>
+                <span class="account">Don't have an Account <a href="index.html">SignUp</a></span>
+            </div>
+        </form>
+    </main>
+    <script src="js/index.js"></script>
+</body>
+</html>
